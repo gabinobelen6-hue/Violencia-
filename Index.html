@@ -1,0 +1,705 @@
+<!DOCTYPE html>  <html lang="es">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>Violencia Doméstica</title>  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  <style>  
+  
+*{  
+    margin:0;  
+    padding:0;  
+    box-sizing:border-box;  
+    font-family:'Poppins',sans-serif;  
+}  
+  
+body{  
+    background:linear-gradient(135deg,#ffe5d9,#fff1cc,#ffd6d6);  
+    color:#5a2a2a;  
+    text-align:center;  
+}  
+  
+/* HEADER */  
+  
+header{  
+    background:linear-gradient(to right,#ffb3b3,#ffe08a);  
+    padding:25px;  
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);  
+}  
+  
+header h1{  
+    font-size:45px;  
+    color:#8b0000;  
+    margin-bottom:15px;  
+}  
+  
+.frase{  
+    background:#fff4a3;  
+    color:#0044cc;  
+    display:inline-block;  
+    padding:12px 22px;  
+    border-radius:20px;  
+    font-size:20px;  
+    font-weight:bold;  
+    margin-bottom:20px;  
+    box-shadow:0 0 10px rgba(0,0,0,0.1);  
+}  
+  
+/* MENÚ */  
+  
+.menu{  
+    display:flex;  
+    justify-content:center;  
+    flex-wrap:wrap;  
+    gap:12px;  
+    margin-top:10px;  
+}  
+  
+.menu a{  
+    text-decoration:none;  
+    background:#ffb3a7;  
+    color:#7a0000;  
+    padding:12px 22px;  
+    border-radius:25px;  
+    font-weight:600;  
+    transition:0.3s;  
+}  
+  
+.menu a:hover{  
+    background:#ffd36e;  
+    transform:scale(1.05);  
+}  
+  
+/* CONTENEDOR */  
+  
+.container{  
+    width:90%;  
+    max-width:1100px;  
+    margin:40px auto;  
+}  
+  
+/* PESTAÑA ÚNICA */  
+  
+.pestana{  
+    background:white;  
+    padding:40px;  
+    border-radius:25px;  
+    box-shadow:0 6px 18px rgba(0,0,0,0.12);  
+    animation:entrada 1s ease;  
+}  
+  
+@keyframes entrada{  
+    from{  
+        opacity:0;  
+        transform:translateY(40px);  
+    }  
+    to{  
+        opacity:1;  
+        transform:translateY(0);  
+    }  
+}  
+  
+h2{  
+    color:#b22222;  
+    font-size:35px;  
+    margin-top:30px;  
+    margin-bottom:20px;  
+}  
+  
+p{  
+    font-size:20px;  
+    line-height:1.9;  
+    margin-bottom:20px;  
+}  
+  
+img{  
+    width:80%;  
+    max-width:500px;  
+    border-radius:20px;  
+    margin-top:20px;  
+    border:5px solid #ffd36e;  
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);  
+}  
+  
+ul{  
+    list-style:none;  
+    margin-top:20px;  
+}  
+  
+ul li{  
+    background:#fff0d6;  
+    margin:15px auto;  
+    padding:15px;  
+    width:85%;  
+    border-radius:15px;  
+    font-size:18px;  
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);  
+}  
+  
+/* BOTONES */  
+  
+.boton{  
+    display:inline-block;  
+    text-decoration:none;  
+    background:#ffb3a7;  
+    color:#7a0000;  
+    padding:14px 25px;  
+    border-radius:30px;  
+    font-weight:bold;  
+    margin-top:15px;  
+    transition:0.3s;  
+}  
+  
+.boton:hover{  
+    background:#ffd36e;  
+    transform:scale(1.05);  
+}  
+  
+/* FOOTER */  
+  
+footer{  
+    background:linear-gradient(to right,#ffb3b3,#ffe08a);  
+    padding:30px;  
+    margin-top:40px;  
+    color:#7a0000;  
+}  
+  
+footer h3{  
+    margin-bottom:15px;  
+    font-size:28px;  
+}  
+  
+footer p{  
+    font-size:18px;  
+}  
+/* TABLA */
+
+table{
+    width:100%;
+    margin-top:30px;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+th{
+    background:#ffb3a7;
+    color:#7a0000;
+    padding:15px;
+    font-size:20px;
+}
+
+td{
+    background:#fff7e8;
+    padding:15px;
+    font-size:18px;
+    border:1px solid #ffd36e;
+}
+
+tr:hover{
+    transform:scale(1.01);
+}
+
+/* VIDEO */
+
+.video-container{
+    margin-top:30px;
+}
+
+iframe{
+    width:90%;
+    max-width:800px;
+    height:450px;
+    border-radius:20px;
+    border:5px solid #ffd36e;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}  
+</style>  </head>  <body>  <header>  <h1>VIOLENCIA DOMÉSTICA</h1>  
+
+<div class="frase">  
+    "El respeto y el amor jamás deben convertirse en violencia"  
+</div>  
+
+<nav class="menu">  
+    <a href="#concepto">Concepto</a>  
+    <a href="#publico">Público</a>  
+    <a href="#proposito">Propósito</a>  
+    <a href="#aminorar">¿Cómo aminorar?</a>  
+    <a href="#fuentes">Fuentes</a>  
+</nav>
+
+</header>  <div class="container">  <div class="pestana">  
+
+    <!-- CONCEPTO -->  
+
+    <h2 id="concepto">¿Qué es la Violencia Doméstica?</h2>  
+
+    <p>  
+        La violencia doméstica es cualquier acción de agresión física,  
+        psicológica, verbal, emocional, económica o sexual ejercida dentro  
+        del hogar o en una relación familiar. Este problema afecta la salud,  
+        la seguridad y el bienestar emocional de las víctimas.  
+    </p>  
+
+    <p>  
+        De acuerdo con información de Psicología Online y documentos  
+        educativos sobre violencia doméstica, este tipo de violencia puede  
+        presentarse mediante amenazas, humillaciones, control excesivo,  
+        insultos, golpes y aislamiento social, causando miedo y daños  
+        emocionales graves.  
+    </p>  
+
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"  
+    alt="Violencia doméstica">  
+
+    <!-- PÚBLICO -->  
+
+    <h2 id="publico">Público Dirigido</h2>  
+
+    <p>  
+        Esta información está dirigida a estudiantes, docentes, familias,  
+        instituciones educativas y sociedad en general.  
+    </p>  
+
+    <p>  
+        El objetivo es crear conciencia sobre la importancia de reconocer,  
+        prevenir y denunciar cualquier tipo de violencia dentro del hogar,  
+        promoviendo el respeto, la igualdad y una convivencia sana.  
+    </p>  
+
+    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop"  
+    alt="Comunidad">  
+
+    <!-- PROPÓSITO -->  
+
+    <h2 id="proposito">Propósito</h2>  
+
+    <p>  
+        El propósito de esta página es informar y concientizar a la sociedad  
+        acerca de las consecuencias de la violencia doméstica y la importancia  
+        de prevenirla.  
+    </p>  
+
+    <p>  
+        También busca fomentar valores como el respeto, la empatía,  
+        la comunicación y la igualdad dentro de las familias, ayudando  
+        a construir hogares más seguros y saludables.  
+    </p>  
+
+    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1200&auto=format&fit=crop"  
+    alt="Apoyo emocional">  
+
+    <!-- AMINORAR -->  
+
+    <h2 id="aminorar">¿Cómo Aminorar la Violencia?</h2>  
+
+    <ul>  
+
+        <li>  
+            ✔ Promover valores de respeto, empatía y tolerancia desde la infancia.  
+        </li>  
+
+        <li>  
+            ✔ Fomentar la comunicación y resolución pacífica de conflictos.  
+        </li>  
+
+        <li>  
+            ✔ Realizar campañas de información y concientización.  
+        </li>  
+
+        <li>  
+            ✔ Brindar apoyo psicológico y legal a las víctimas.  
+        </li>  
+
+        <li>  
+            ✔ Denunciar cualquier acto de violencia doméstica.  
+        </li>  
+
+        <li>  
+            ✔ Crear redes de apoyo y espacios seguros para las personas afectadas.  
+        </li>  
+
+    </ul>  
+
+    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1200&auto=format&fit=crop"  
+    alt="Prevención">  
+<!-- AGREGAR ESTE CÓDIGO DEBAJO DE LA SECCIÓN "¿CÓMO AMINORAR LA VIOLENCIA?" -->
+
+<!-- INFORMACIÓN AMPLIADA -->
+
+<h2 id="informacion">Consecuencias de la Violencia Doméstica</h2>
+
+<p>
+    La violencia doméstica provoca daños físicos y emocionales que afectan
+    profundamente la vida de las personas. Muchas víctimas presentan miedo,
+    ansiedad, depresión, inseguridad y baja autoestima.
+</p>
+
+<p>
+    Además, este problema puede afectar el rendimiento escolar, las relaciones
+    familiares y la convivencia social. Las niñas, niños y adolescentes que
+    viven en ambientes violentos pueden repetir conductas agresivas en el futuro.
+</p>
+
+<div class="imagenes-animadas">
+
+    <img class="animada"
+    src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?q=80&w=1200&auto=format&fit=crop"
+    alt="Reflexión">
+
+    <img class="animada"
+    src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=1200&auto=format&fit=crop"
+    alt="Apoyo">
+
+</div>
+
+<!-- TIPOS DE VIOLENCIA -->
+
+<h2>Tipos de Violencia Doméstica</h2>
+
+<ul>
+
+    <li>
+        ✔ <strong>Violencia física:</strong> golpes, empujones o agresiones al cuerpo.
+    </li>
+
+    <li>
+        ✔ <strong>Violencia psicológica:</strong> amenazas, humillaciones e insultos.
+    </li>
+
+    <li>
+        ✔ <strong>Violencia económica:</strong> controlar o quitar dinero y recursos.
+    </li>
+
+    <li>
+        ✔ <strong>Violencia sexual:</strong> obligar a una persona a realizar actos sin consentimiento.
+    </li>
+
+    <li>
+        ✔ <strong>Violencia verbal:</strong> palabras ofensivas que dañan emocionalmente.
+    </li>
+
+</ul>
+
+<div class="imagenes-animadas">
+
+    <img class="animada"
+    src="https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=1200&auto=format&fit=crop"
+    alt="Ayuda">
+
+    <img class="animada"
+    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+    alt="Comunidad">
+
+</div>
+
+<!-- VIDEO -->
+
+<h2 id="video">Video Informativo</h2>
+
+<p>
+    El siguiente video explica de manera clara la importancia de prevenir
+    la violencia doméstica y promover relaciones sanas y respetuosas.
+</p>
+
+<div class="video-container">
+
+    <iframe width="800" height="450"
+    src="https://www.youtube.com/embed/knhgOVoQmHk"
+    title="Video sobre violencia doméstica"
+    frameborder="0"
+    allowfullscreen>
+    </iframe>
+
+</div>
+
+<!-- AGREGAR ESTE CSS DEBAJO DEL CÓDIGO CSS EXISTENTE -->
+
+<style>
+
+.imagenes-animadas{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    margin-top:30px;
+}
+
+.animada{
+    width:320px;
+    max-width:90%;
+    border-radius:20px;
+    transition:0.5s;
+    animation:flotar 3s infinite ease-in-out;
+}
+
+.animada:hover{
+    transform:scale(1.08);
+}
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.video-container{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+}
+
+iframe{
+    width:90%;
+    max-width:800px;
+    border-radius:20px;
+    border:6px solid #ffd36e;
+    box-shadow:0 5px 18px rgba(0,0,0,0.2);
+}
+/* TABLA */
+
+table{
+    width:100%;
+    margin-top:30px;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+th{
+    background:#ffb3a7;
+    color:#7a0000;
+    padding:15px;
+    font-size:20px;
+}
+
+td{
+    background:#fff7e8;
+    padding:15px;
+    font-size:18px;
+    border:1px solid #ffd36e;
+}
+
+tr:hover{
+    transform:scale(1.01);
+}
+
+/* VIDEO */
+
+.video-container{
+    margin-top:30px;
+}
+
+iframe{
+    width:90%;
+    max-width:800px;
+    height:450px;
+    border-radius:20px;
+    border:5px solid #ffd36e;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+</style><!-- TABLA INFORMATIVA -->
+
+<h2 id="tabla">Tabla Informativa sobre Violencia Doméstica</h2>
+
+<p>
+    La siguiente tabla muestra algunos tipos de violencia doméstica,
+    ejemplos y sus posibles consecuencias.
+</p>
+
+<div class="tabla-contenedor">
+
+<table>
+
+<tr>
+
+<th>Tipo de violencia</th>
+<th>Ejemplos</th>
+<th>Consecuencias</th>
+
+</tr>
+
+<tr>
+
+<td>Física</td>
+
+<td>
+Golpes, empujones, agresiones o lesiones
+</td>
+
+<td>
+Dolor físico, lesiones y daños a la salud
+</td>
+
+</tr>
+
+<tr>
+
+<td>Psicológica</td>
+
+<td>
+Amenazas, humillaciones y manipulación
+</td>
+
+<td>
+Miedo, ansiedad y baja autoestima
+</td>
+
+</tr>
+
+<tr>
+
+<td>Verbal</td>
+
+<td>
+Insultos, gritos y palabras ofensivas
+</td>
+
+<td>
+Daño emocional y pérdida de confianza
+</td>
+
+</tr>
+
+<tr>
+
+<td>Económica</td>
+
+<td>
+Control del dinero o impedir trabajar
+</td>
+
+<td>
+Dependencia económica y dificultades personales
+</td>
+
+</tr>
+
+<tr>
+
+<td>Sexual</td>
+
+<td>
+Obligar a una persona a realizar actos sin consentimiento
+</td>
+
+<td>
+Daños físicos y emocionales
+</td>
+
+</tr>
+
+</table>
+
+</div>
+  
+    <!-- FUENTES -->  
+
+    <h2 id="fuentes">Fuentes de Información</h2>  
+
+    <p>  
+        Consulta más información en los siguientes enlaces:  
+    </p>  
+
+    <a class="boton"  
+    href="https://www.psicologia-online.com/violencia-domestica-que-es-tipos-causas-y-consecuencias-4684.html"  
+    target="_blank">  
+        Psicología Online  
+    </a>  
+
+    <br><br>  
+
+    <a class="boton"  
+    href="https://www.utn.ac.cr/sites/default/files/Violencia%20Dom%C3%A9stica%20%2812h%29.pdf"  
+    target="_blank">  
+        Documento PDF  
+    </a>  
+
+</div>
+<!-- PROYECTO PAEC -->
+
+<h2 id="paec">Proyecto PAEC sobre la Violencia Doméstica</h2>
+
+<p>
+    El Proyecto PAEC sobre la violencia doméstica tiene como finalidad
+    desarrollar acciones de aprendizaje y concientización para que las
+    personas comprendan la importancia de prevenir este problema social.
+</p>
+
+<p>
+    A través de actividades educativas, investigaciones, campañas y difusión
+    de información, se busca que los estudiantes y la comunidad identifiquen
+    las causas, consecuencias y formas de actuar ante situaciones de violencia
+    dentro del hogar.
+</p>
+
+<p>
+    La violencia doméstica afecta el bienestar físico, emocional y social
+    de las personas, por ello es importante generar espacios donde exista
+    respeto, igualdad y comunicación para construir relaciones saludables.
+</p>
+
+<h2>Objetivo del Proyecto PAEC</h2>
+
+<ul>
+
+<li>
+✔ Informar a la comunidad sobre qué es la violencia doméstica.
+</li>
+
+<li>
+✔ Crear conciencia sobre sus consecuencias físicas y emocionales.
+</li>
+
+<li>
+✔ Promover valores como el respeto, la empatía y la igualdad.
+</li>
+
+<li>
+✔ Fomentar la prevención y la resolución pacífica de conflictos.
+</li>
+
+<li>
+✔ Motivar a las personas a denunciar y buscar ayuda cuando exista violencia.
+</li>
+
+</ul>
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+alt="Proyecto PAEC">
+
+<p style="
+background:#fff4a3;
+color:#0044cc;
+padding:15px;
+border-radius:20px;
+font-weight:bold;
+margin-top:20px;">
+
+"Construir una sociedad libre de violencia es responsabilidad de todos."
+
+</p>
+</div>  <footer>  <h3>Concientización Social</h3>  
+
+<p>  
+    La violencia doméstica no debe normalizarse.  
+    Una sociedad informada puede construir hogares  
+    más seguros y saludables.  
+</p>  
+
+<br>  
+
+<p>  
+    GABINO HERNÁNDEZ MARÍA BELÉN 3° 1 MATUTINO  
+</p>
+
+</footer>  </body>  
+</html>
